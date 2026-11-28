@@ -1,0 +1,372 @@
+[
+  {
+    "title": "image 1",
+    "folder": "Cast",
+    "src": "/media/cast/image-1.jpg"
+  },
+  {
+    "title": "image 10",
+    "folder": "Cast",
+    "src": "/media/cast/image-10.jpg"
+  },
+  {
+    "title": "image 11",
+    "folder": "Cast",
+    "src": "/media/cast/image-11.jpg"
+  },
+  {
+    "title": "image 12",
+    "folder": "Cast",
+    "src": "/media/cast/image-12.jpg"
+  },
+  {
+    "title": "image 14-1",
+    "folder": "Cast",
+    "src": "/media/cast/image-14-1.jpg"
+  },
+  {
+    "title": "image 14",
+    "folder": "Cast",
+    "src": "/media/cast/image-14.jpg"
+  },
+  {
+    "title": "image 16",
+    "folder": "Cast",
+    "src": "/media/cast/image-16.jpg"
+  },
+  {
+    "title": "image 17",
+    "folder": "Cast",
+    "src": "/media/cast/image-17.jpg"
+  },
+  {
+    "title": "image 18",
+    "folder": "Cast",
+    "src": "/media/cast/image-18.jpg"
+  },
+  {
+    "title": "image 19",
+    "folder": "Cast",
+    "src": "/media/cast/image-19.jpg"
+  },
+  {
+    "title": "image 20-1",
+    "folder": "Cast",
+    "src": "/media/cast/image-20-1.jpg"
+  },
+  {
+    "title": "image 20",
+    "folder": "Cast",
+    "src": "/media/cast/image-20.jpg"
+  },
+  {
+    "title": "image 21",
+    "folder": "Cast",
+    "src": "/media/cast/image-21.jpg"
+  },
+  {
+    "title": "image 22",
+    "folder": "Cast",
+    "src": "/media/cast/image-22.jpg"
+  },
+  {
+    "title": "image 23",
+    "folder": "Cast",
+    "src": "/media/cast/image-23.jpg"
+  },
+  {
+    "title": "image 24",
+    "folder": "Cast",
+    "src": "/media/cast/image-24.jpg"
+  },
+  {
+    "title": "image 25",
+    "folder": "Cast",
+    "src": "/media/cast/image-25.jpg"
+  },
+  {
+    "title": "image 26",
+    "folder": "Cast",
+    "src": "/media/cast/image-26.jpg"
+  },
+  {
+    "title": "Disneyplus",
+    "folder": "FX ' HULU CREDITS",
+    "src": "/media/fx-hulu-credits/disneyplus.png"
+  },
+  {
+    "title": "FX THE BEAR",
+    "folder": "FX ' HULU CREDITS",
+    "src": "/media/fx-hulu-credits/fx-the-bear.png"
+  },
+  {
+    "title": "WATCH ON HULU BLACK",
+    "folder": "FX ' HULU CREDITS",
+    "src": "/media/fx-hulu-credits/watch-on-hulu-black.png"
+  },
+  {
+    "title": "WATCH ON HULU",
+    "folder": "FX ' HULU CREDITS",
+    "src": "/media/fx-hulu-credits/watch-on-hulu.png"
+  },
+  {
+    "title": "A little bit of cooking",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/a-little-bit-of-cooking.jpg"
+  },
+  {
+    "title": "Award wining series The Bear",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/award-wining-series-the-bear.jpg"
+  },
+  {
+    "title": "Ayo and Jeremy",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ayo-and-jeremy.jpg"
+  },
+  {
+    "title": "Ayo and Lionel outside of set",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ayo-and-lionel-outside-of-set.jpg"
+  },
+  {
+    "title": "Ayo Edebiri, Ebon Moss-Bachrach and Jeremy Allen White",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ayo-edebiri-ebon-moss-bachrach-and-jeremy-allen-white.jpg"
+  },
+  {
+    "title": "Ayo with Liza",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ayo-with-liza.jpg"
+  },
+  {
+    "title": "Behind the scenes of season 1",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/behind-the-scenes-of-season-1.jpg"
+  },
+  {
+    "title": "BTS",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/bts.jpg"
+  },
+  {
+    "title": "Conference",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/conference.jpg"
+  },
+  {
+    "title": "Dinner cast",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/dinner-cast.jpg"
+  },
+  {
+    "title": "Dinner time",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/dinner-time.jpg"
+  },
+  {
+    "title": "Ebon and Lionel Boyce",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ebon-and-lionel-boyce.jpg"
+  },
+  {
+    "title": "Ebon hugs Jeremy",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/ebon-hugs-jeremy.jpg"
+  },
+  {
+    "title": "Fun at the red carpet",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/fun-at-the-red-carpet.jpg"
+  },
+  {
+    "title": "Jeremy allen white hugging Ayo Edebiri",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/jeremy-allen-white-hugging-ayo-edebiri.jpg"
+  },
+  {
+    "title": "Jeremy and Matty Matherson The bear premiere",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/jeremy-and-matty-matherson-the-bear-premiere.jpg"
+  },
+  {
+    "title": "Jeremy outside of set",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/jeremy-outside-of-set.jpg"
+  },
+  {
+    "title": "Lionel on set",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/lionel-on-set.jpg"
+  },
+  {
+    "title": "Liza Colon-Zayas script reading",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/liza-colon-zayas-script-reading.jpg"
+  },
+  {
+    "title": "Matty with Jeremy",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/matty-with-jeremy.jpg"
+  },
+  {
+    "title": "Picture on set",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/picture-on-set.jpg"
+  },
+  {
+    "title": "Red carpet",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/red-carpet.jpg"
+  },
+  {
+    "title": "Season 3",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/season-3.jpg"
+  },
+  {
+    "title": "Selfie",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/selfie.jpg"
+  },
+  {
+    "title": "The cast on set",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/the-cast-on-set.jpg"
+  },
+  {
+    "title": "The original beef of chicagoland",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/the-original-beef-of-chicagoland.jpg"
+  },
+  {
+    "title": "The team",
+    "folder": "Gallery/BTS",
+    "src": "/media/gallery/bts/the-team.jpg"
+  },
+  {
+    "title": "Season 1",
+    "folder": "Gallery/Galleries",
+    "src": "/media/gallery/galleries/season-1.jpg"
+  },
+  {
+    "title": "Season 2",
+    "folder": "Gallery/Galleries",
+    "src": "/media/gallery/galleries/season-2.jpg"
+  },
+  {
+    "title": "Season 3",
+    "folder": "Gallery/Galleries",
+    "src": "/media/gallery/galleries/season-3.jpg"
+  },
+  {
+    "title": "Season 4",
+    "folder": "Gallery/Galleries",
+    "src": "/media/gallery/galleries/season-4.jpg"
+  },
+  {
+    "title": "Season 5",
+    "folder": "Gallery/Galleries",
+    "src": "/media/gallery/galleries/season-5.jpg"
+  },
+  {
+    "title": "Lnading Gallery",
+    "folder": "Gallery/Landing",
+    "src": "/media/gallery/landing/lnading-gallery.jpg"
+  },
+  {
+    "title": "Bear Logo",
+    "folder": "Landing",
+    "src": "/media/landing/bear-logo.png"
+  },
+  {
+    "title": "image 1",
+    "folder": "Landing",
+    "src": "/media/landing/image-1.jpg"
+  },
+  {
+    "title": "footer soundtracks",
+    "folder": "Soundtracks",
+    "src": "/media/soundtracks/footer-soundtracks.jpg"
+  },
+  {
+    "title": "landing soundtracks",
+    "folder": "Soundtracks",
+    "src": "/media/soundtracks/landing-soundtracks.jpg"
+  },
+  {
+    "title": "notes image",
+    "folder": "Soundtracks",
+    "src": "/media/soundtracks/notes-image.jpg"
+  },
+  {
+    "title": "the bear series ilustration",
+    "folder": "Soundtracks",
+    "src": "/media/soundtracks/the-bear-series-ilustration.jpg"
+  },
+  {
+    "title": "COURSE 1 S1",
+    "folder": "Story",
+    "src": "/media/story/course-1-s1.jpg"
+  },
+  {
+    "title": "COURSE 2 S2",
+    "folder": "Story",
+    "src": "/media/story/course-2-s2.jpg"
+  },
+  {
+    "title": "COURSE 3 S3",
+    "folder": "Story",
+    "src": "/media/story/course-3-s3.jpg"
+  },
+  {
+    "title": "COURSE 4 S4",
+    "folder": "Story",
+    "src": "/media/story/course-4-s4.jpg"
+  },
+  {
+    "title": "COURSE 5 S5 FINAL SEASON",
+    "folder": "Story",
+    "src": "/media/story/course-5-s5-final-season.jpg"
+  },
+  {
+    "title": "i love you dude let it rip",
+    "folder": "Story",
+    "src": "/media/story/i-love-you-dude-let-it-rip.jpg"
+  },
+  {
+    "title": "image 9",
+    "folder": "Story",
+    "src": "/media/story/image-9.jpg"
+  },
+  {
+    "title": "INTERSECTION 1",
+    "folder": "Story",
+    "src": "/media/story/intersection-1.jpg"
+  },
+  {
+    "title": "INTERSECTION 2",
+    "folder": "Story",
+    "src": "/media/story/intersection-2.jpg"
+  },
+  {
+    "title": "INTERSECTION 3",
+    "folder": "Story",
+    "src": "/media/story/intersection-3.jpg"
+  },
+  {
+    "title": "INTERSECTION 4",
+    "folder": "Story",
+    "src": "/media/story/intersection-4.jpg"
+  },
+  {
+    "title": "Landing Story",
+    "folder": "Story",
+    "src": "/media/story/landing-story.png"
+  },
+  {
+    "title": "LANDING WATCH NOW",
+    "folder": "Watch Now",
+    "src": "/media/watch-now/landing-watch-now.jpg"
+  }
+]
