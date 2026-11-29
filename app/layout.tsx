@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo_Black, Caveat, Konkhmer_Sleokchher, Libre_Franklin } from "next/font/google";
 import { Frame } from "@/components/frame";
+import { asset } from "@/lib/asset";
 import "./globals.css";
 import "lenis/dist/lenis.css";
 
@@ -32,8 +33,8 @@ export const metadata: Metadata = {
   title: "The Bear",
   description: "A cinematic design study of The Bear. Five seasons, told as a five-course meal.",
   icons: {
-    icon: [{ url: "/media/landing/bear-mark.png", type: "image/png" }],
-    apple: "/media/landing/bear-mark.png",
+    icon: [{ url: asset("/media/landing/bear-mark.png"), type: "image/png" }],
+    apple: asset("/media/landing/bear-mark.png"),
   },
 };
 
