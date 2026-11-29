@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Credits — The Bear",
@@ -10,7 +11,7 @@ export default function CreditsPage() {
       <header className="credits-hero">
         <p>The Bear</p>
         <div className="credits-title">
-          <img className="credits-logo" src="/media/landing/bear-mark.png" alt="" />
+          <img className="credits-logo" src={asset("/media/landing/bear-mark.png")} alt="" />
           <h1>Credits</h1>
         </div>
       </header>

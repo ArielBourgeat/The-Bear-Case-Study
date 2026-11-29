@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { soundtracks } from "@/data/soundtracks";
 import { MaskedHero } from "@/components/masked-hero";
+import { asset } from "@/lib/asset";
 
 function clock(percent: number, label: string) {
   const [minutes, seconds] = label.split(":").map(Number);
@@ -30,7 +31,7 @@ export default function MusicPage() {
         cue
         label="Music"
       />
-      <img className="notes-photo" src="/media/soundtracks/notes-image.jpg" alt="A lined note that reads Every second counts!" />
+      <img className="notes-photo" src={asset("/media/soundtracks/notes-image.jpg")} alt="A lined note that reads Every second counts!" />
       <section className="notebook" aria-label="Soundtrack notes">
         <p className="notes-label">Notes</p>
         {soundtracks.map((item) => {
@@ -47,7 +48,7 @@ export default function MusicPage() {
               </button>
               {expanded ? (
                 <div className="season-panel">
-                  <img src={item.image} alt={item.alt} />
+                  <img src={asset(item.image)} alt={item.alt} />
                   <div>
                     <p className="track-head">{item.tracks.length} tracks</p>
                     <p className="track-note">{item.note}</p>
@@ -111,7 +112,7 @@ export default function MusicPage() {
       </section>
 
       <footer className="photo-footer">
-        <img src="/media/soundtracks/footer-soundtracks.jpg" alt="The kitchen crew in black and white" />
+        <img src={asset("/media/soundtracks/footer-soundtracks.jpg")} alt="The kitchen crew in black and white" />
         <p>The Bear</p>
       </footer>
     </>

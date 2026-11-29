@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { asset } from "@/lib/asset";
 
 export type LightItem = {
   src: string;
@@ -54,7 +55,7 @@ export function Lightbox({
         </button>
       ) : null}
       <figure>
-        <img src={item.src} alt={item.title} />
+        <img src={asset(item.src)} alt={item.title} />
         <figcaption>{item.caption ?? item.title}</figcaption>
         {items.length > 1 ? (
           <p className="lightbox-count">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, type ReactNode } from "react";
+import { asset } from "@/lib/asset";
 
 type MaskedHeroProps = {
   lines: string[];
@@ -60,7 +61,7 @@ export function MaskedHero({
           </mask>
         </defs>
         <image
-          href={image}
+          href={asset(image)}
           x={imageX}
           y={imageY}
           width={imageW}

@@ -5,6 +5,7 @@ import media from "@/data/media.json";
 import { extraTitles, photoCaptions, sceneTitles, seasons } from "@/data/content";
 import { MaskedHero } from "@/components/masked-hero";
 import { Lightbox, type LightItem } from "@/components/lightbox";
+import { asset } from "@/lib/asset";
 
 type MediaFile = { title: string; folder: string; src: string };
 
@@ -99,7 +100,7 @@ export default function GalleryPage() {
                 })
               }
             >
-              <img src={season.image} alt={season.alt} />
+              <img src={asset(season.image)} alt={season.alt} />
               <h3>{season.title}</h3>
               <p>{season.meta}</p>
             </button>
@@ -119,7 +120,7 @@ export default function GalleryPage() {
               key={item.src}
               onClick={() => setOpen({ items: btsItems, index })}
             >
-              <img src={item.src} alt="" />
+              <img src={asset(item.src)} alt="" />
               <span className="card-title">{item.title}</span>
             </button>
           ))}
@@ -146,7 +147,7 @@ export default function GalleryPage() {
               key={item.src}
               onClick={() => setOpen({ items: videoItems, index })}
             >
-              <img src={item.src} alt="" />
+              <img src={asset(item.src)} alt="" />
               <span className="play" aria-hidden="true" />
               <span className="card-title">{item.title}</span>
             </button>
@@ -155,7 +156,7 @@ export default function GalleryPage() {
       </section>
 
       <footer className="fx-foot">
-        <img src="/media/fx-hulu-credits/fx-the-bear.png" alt="FX, The Bear" />
+        <img src={asset("/media/fx-hulu-credits/fx-the-bear.png")} alt="FX, The Bear" />
         <a href="https://www.fxnetworks.com/shows/the-bear" target="_blank" rel="noreferrer">
           fxnetworks.com/shows/the-bear
         </a>

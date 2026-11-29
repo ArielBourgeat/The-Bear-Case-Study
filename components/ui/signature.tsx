@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { parse as parseFont } from "opentype.js";
+import { asset } from "@/lib/asset";
 import { cn } from "@/lib/utils";
 
 interface SignatureProps {
@@ -65,7 +66,7 @@ export function Signature({
       try {
         const fontPaths = fontUrl
           ? [fontUrl]
-          : ["/LastoriaBoldRegular.otf", "https://www.componentry.fun/LastoriaBoldRegular.otf"];
+          : [asset("/LastoriaBoldRegular.otf"), "https://www.componentry.fun/LastoriaBoldRegular.otf"];
 
         let font;
         for (const path of fontPaths) {

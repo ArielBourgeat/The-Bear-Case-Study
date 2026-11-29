@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { HeatmapLogo } from "@/components/ui/heatmap-logo";
+import { asset } from "@/lib/asset";
 
 const ReadyContext = createContext(false);
 
@@ -130,7 +131,7 @@ export function Loader({ children }: { children: ReactNode }) {
       {gone ? null : (
         <div className={`loader ${ready ? "is-done" : ""}`} role="status" aria-live="polite">
           <p className="sr-only">{ready ? "Loaded" : "Loading"}</p>
-          <HeatmapLogo image="/logo.png?heat=1" background="#000000" glow={0.45} />
+          <HeatmapLogo image={asset("/logo.png?heat=1")} background="#000000" glow={0.45} />
         </div>
       )}
     </ReadyContext.Provider>

@@ -2,6 +2,7 @@
 
 import { useRef, type ReactNode } from "react";
 import { MaskedHero } from "@/components/masked-hero";
+import { asset } from "@/lib/asset";
 
 function MagneticLink({
   href,
@@ -49,14 +50,14 @@ export default function WatchPage() {
       <div className="watch-bar">
         <div className="watch-lead">
           <strong>Full seasons —</strong>
-          <img className="hulu-word" src="/media/fx-hulu-credits/watch-on-hulu.png" alt="Watch on Hulu" />
+          <img className="hulu-word" src={asset("/media/fx-hulu-credits/watch-on-hulu.png")} alt="Watch on Hulu" />
         </div>
         <div className="watch-actions">
           <MagneticLink href="https://www.hulu.com/series/the-bear" className="hulu-button" label="Watch The Bear on Hulu">
-            <img src="/media/fx-hulu-credits/watch-on-hulu-black.png" alt="" />
+            <img src={asset("/media/fx-hulu-credits/watch-on-hulu-black.png")} alt="" />
           </MagneticLink>
           <MagneticLink href="https://www.disneyplus.com/" className="disney-link" label="Disney Plus">
-            <img src="/media/fx-hulu-credits/disneyplus.png" alt="Disney+" />
+            <img src={asset("/media/fx-hulu-credits/disneyplus.png")} alt="Disney+" />
           </MagneticLink>
         </div>
       </div>

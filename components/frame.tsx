@@ -8,6 +8,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { links } from "@/data/content";
 import { Loader } from "@/components/loader";
+import { asset } from "@/lib/asset";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -112,7 +113,7 @@ export function Frame({ children }: { children: ReactNode }) {
               </Link>
             ))}
           </nav>
-          <img className="menu-fx" src="/media/fx-hulu-credits/fx-the-bear.png" alt="FX, The Bear" />
+          <img className="menu-fx" src={asset("/media/fx-hulu-credits/fx-the-bear.png")} alt="FX, The Bear" />
         </aside>
       </div>
       </Loader>
